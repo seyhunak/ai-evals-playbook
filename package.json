@@ -1,0 +1,21 @@
+{
+  "name": "ai-evals-playbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build scripts for the AI evals playbook (PDF) and slide deck (PPTX)",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "deck": "node src/deck/build.js",
+    "pdf": "python3 src/playbook/build.py && node src/playbook/render.js",
+    "gif": "node src/deck/gif.js",
+    "build": "npm run pdf && npm run deck",
+    "test": "python3 -m unittest discover -s src/example",
+    "example": "python3 src/example/evals.py"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "playwright": "^1.58.2",
+    "pptxgenjs": "^4.0.1"
+  }
+}
