@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/github/license/seyhunak/ai-evals-playbook?color=0B5563)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/seyhunak/ai-evals-playbook?logo=github&color=0B5563)](https://github.com/seyhunak/ai-evals-playbook/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/seyhunak/ai-evals-playbook?logo=github&color=0B5563)](https://github.com/seyhunak/ai-evals-playbook/forks)
+[![GitHub forks](https://img.shields.io/github/forks/seyhunak/ai-evals-playbook?color=0B5563&logo=github)](https://github.com/seyhunak/ai-evals-playbook/forks)
 [![Open issues](https://img.shields.io/github/issues/seyhunak/ai-evals-playbook?logo=github&color=0B5563)](https://github.com/seyhunak/ai-evals-playbook/issues)
 [![Last commit](https://img.shields.io/github/last-commit/seyhunak/ai-evals-playbook?logo=github&color=0B5563)](https://github.com/seyhunak/ai-evals-playbook/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-0B5563)](CONTRIBUTING.md)
